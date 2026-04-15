@@ -1,0 +1,13 @@
+﻿"Výpis č. 9/2023 z účtu ""2500819097/2010"""
+"Majitel účtu: Kolčák, Miloš, Oravská Polhora 277, Oravská Polhora, 02947, Slovenská republika"
+"Vytvořeno v aplikaci Internetbanking 2.0: 10.04.2026 21:12:22"
+"Období: 01.09.2023 - 30.09.2023"
+"Počáteční stav účtu k 01.09.2023: 3513,3 CZK"
+"Koncový stav účtu k 30.09.2023: 12847,3 CZK"
+"Suma příjmů: +15000 CZK"
+"Suma výdajů: -5666 CZK"
+
+"ID operace";"Datum";"Objem";"Měna";"Protiúčet";"Název protiúčtu";"Kód banky";"Název banky";"KS";"VS";"SS";"Poznámka";"Zpráva pro příjemce";"Typ";"Provedl";"Upřesnění";"Poznámka";"BIC";"ID pokynu"
+"26166433148";"01.09.2023";"-2944";"CZK";"1011-7921101";"";"0710";"Česká národní banka";"7618";"10745470";"";"OSVČ - Sociální pojištění";"OSVČ - Sociální pojištění";"Bezhotovostní platba";"";"";"OSVČ - Sociální pojištění";"";"34399207520"
+"26175790139";"06.09.2023";"15000";"CZK";"2402212603";"Penaženka";"2010";"Fio banka, a.s.";"";"";"";"";"";"Platba převodem uvnitř banky";"";"";"";"";"34432028330"
+"26175790456";"06.09.2023";"-2722";"CZK";"2070101041";"";"0710";"Česká národní banka";"0858";"9303510700";"";"OZP - Zdravotní pojištění";"OZP - Zdravotní pojištění";"Bezhotovostní platba";"Kolčák, Miloš";"";"OZP - Zdravotní pojištění";"";"34432029713"

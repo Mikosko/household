@@ -1,0 +1,13 @@
+﻿"Výpis č. 7/2023 z účtu ""2402212603/2010"""
+"Majitel účtu: Kolčák, Miloš, Oravská Polhora 277, Oravská Polhora, 02947, Slovenská republika"
+"Vytvořeno v aplikaci Internetbanking 2.0: 10.04.2026 21:12:46"
+"Období: 01.07.2023 - 31.07.2023"
+"Počáteční stav účtu k 01.07.2023: 242716,47 CZK"
+"Koncový stav účtu k 31.07.2023: 228382,43 CZK"
+"Suma příjmů: +783,48 CZK"
+"Suma výdajů: -15117,52 CZK"
+
+"ID operace";"Datum";"Objem";"Měna";"Protiúčet";"Název protiúčtu";"Kód banky";"Název banky";"KS";"VS";"SS";"Poznámka";"Zpráva pro příjemce";"Typ";"Provedl";"Upřesnění";"Poznámka";"BIC";"ID pokynu"
+"26097744813";"07.07.2023";"-15000";"CZK";"2300819105";"Kolčák, Miloš";"2010";"Fio banka, a.s.";"";"";"";"";"";"Platba převodem uvnitř banky";"Kolčák, Miloš";"";"";"";"34112856854"
+"26126941819";"31.07.2023";"783,48";"CZK";"";"";"";"";"";"";"";"";"";"Připsaný úrok";"";"";"";"";"34237172008"
+"26126941821";"31.07.2023";"-117,52";"CZK";"";"";"";"";"";"";"";"";"";"Odvod daně z úroků";"";"";"";"";"34237172008"

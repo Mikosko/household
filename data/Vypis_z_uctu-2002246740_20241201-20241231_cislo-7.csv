@@ -1,0 +1,12 @@
+﻿"Výpis č. 7/2024 z účtu ""2002246740/2010"""
+"Majitel účtu: Kolčák, Miloš, Oravská Polhora 277, Oravská Polhora, 02947, Slovenská republika"
+"Vytvořeno v aplikaci Internetbanking 2.0: 10.04.2026 21:11:57"
+"Období: 01.12.2024 - 31.12.2024"
+"Počáteční stav účtu k 01.12.2024: 2000 CZK"
+"Koncový stav účtu k 31.12.2024: 4300 CZK"
+"Suma příjmů: +4300 CZK"
+"Suma výdajů: -2000 CZK"
+
+"ID operace";"Datum";"Objem";"Měna";"Protiúčet";"Název protiúčtu";"Kód banky";"Název banky";"KS";"VS";"SS";"Poznámka";"Zpráva pro příjemce";"Typ";"Provedl";"Upřesnění";"Poznámka";"BIC";"ID pokynu"
+"26834041455";"16.12.2024";"4300";"CZK";"2600662285";"Rajnošková, Jitka";"2010";"Fio banka, a.s.";"";"";"";"";"";"Platba převodem uvnitř banky";"";"";"";"";"36973037527"
+"26838365342";"18.12.2024";"-2000";"CZK";"2300819105";"Kolčák, Miloš";"2010";"Fio banka, a.s.";"";"";"";"";"";"Platba převodem uvnitř banky";"Kolčák, Miloš";"";"";"";"36990799922"

@@ -1,0 +1,13 @@
+﻿"Výpis č. 11/2025 z účtu ""2402212603/2010"""
+"Majitel účtu: Kolčák, Miloš, Oravská Polhora 277, Oravská Polhora, 02947, Slovenská republika"
+"Vytvořeno v aplikaci Internetbanking 2.0: 10.04.2026 21:13:13"
+"Období: 01.11.2025 - 30.11.2025"
+"Počáteční stav účtu k 01.11.2025: 171893,26 CZK"
+"Koncový stav účtu k 30.11.2025: 137171,29 CZK"
+"Suma příjmů: +327,09 CZK"
+"Suma výdajů: -35049,06 CZK"
+
+"ID operace";"Datum";"Objem";"Měna";"Protiúčet";"Název protiúčtu";"Kód banky";"Název banky";"KS";"VS";"SS";"Poznámka";"Zpráva pro příjemce";"Typ";"Provedl";"Upřesnění";"Poznámka";"BIC";"ID pokynu"
+"27335791476";"10.11.2025";"-35000";"CZK";"5075481083";"";"0800";"Česká spořitelna, a.s.";"";"";"";"Miloš Kolčák - Hypotéka";"Miloš Kolčák - Hypotéka";"Okamžitá odchozí platba";"Kolčák, Miloš";"";"Miloš Kolčák - Hypotéka";"";"38895857196"
+"27367481618";"30.11.2025";"327,09";"CZK";"";"";"";"";"";"";"";"";"";"Připsaný úrok";"";"";"";"";"39022672270"
+"27367481619";"30.11.2025";"-49,06";"CZK";"";"";"";"";"";"";"";"";"";"Odvod daně z úroků";"";"";"";"";"39022672270"

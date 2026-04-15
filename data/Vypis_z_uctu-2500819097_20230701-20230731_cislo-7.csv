@@ -1,0 +1,13 @@
+﻿"Výpis č. 7/2023 z účtu ""2500819097/2010"""
+"Majitel účtu: Kolčák, Miloš, Oravská Polhora 277, Oravská Polhora, 02947, Slovenská republika"
+"Vytvořeno v aplikaci Internetbanking 2.0: 10.04.2026 21:12:20"
+"Období: 01.07.2023 - 31.07.2023"
+"Počáteční stav účtu k 01.07.2023: 20188,3 CZK"
+"Koncový stav účtu k 31.07.2023: 12179,3 CZK"
+"Suma příjmů: 0 CZK"
+"Suma výdajů: -8009 CZK"
+
+"ID operace";"Datum";"Objem";"Měna";"Protiúčet";"Název protiúčtu";"Kód banky";"Název banky";"KS";"VS";"SS";"Poznámka";"Zpráva pro příjemce";"Typ";"Provedl";"Upřesnění";"Poznámka";"BIC";"ID pokynu"
+"26088282926";"01.07.2023";"-2944";"CZK";"1011-7921101";"";"0710";"Česká národní banka";"7618";"10745470";"";"OSVČ - Sociální pojištění";"OSVČ - Sociální pojištění";"Bezhotovostní platba";"";"";"OSVČ - Sociální pojištění";"";"34080516209"
+"26088282927";"01.07.2023";"-2722";"CZK";"2070101041";"";"0710";"Česká národní banka";"0858";"9303510700";"";"OZP - Zdravotní pojištění";"OZP - Zdravotní pojištění";"Bezhotovostní platba";"";"";"OZP - Zdravotní pojištění";"";"34080516213"
+"26100529677";"10.07.2023";"-2343";"CZK";"2900925040";"";"2010";"Fio banka, a.s.";"";"239042264";"";"";"QRPLATBA";"Platba převodem uvnitř banky";"Kolčák, Miloš";"";"QRPLATBA";"";"34124654435"

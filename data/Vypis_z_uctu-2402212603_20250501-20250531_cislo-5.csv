@@ -1,0 +1,13 @@
+﻿"Výpis č. 5/2025 z účtu ""2402212603/2010"""
+"Majitel účtu: Kolčák, Miloš, Oravská Polhora 277, Oravská Polhora, 02947, Slovenská republika"
+"Vytvořeno v aplikaci Internetbanking 2.0: 10.04.2026 21:13:07"
+"Období: 01.05.2025 - 31.05.2025"
+"Počáteční stav účtu k 01.05.2025: 159,54 CZK"
+"Koncový stav účtu k 31.05.2025: 9,67 CZK"
+"Suma příjmů: +0,15 CZK"
+"Suma výdajů: -150,02 CZK"
+
+"ID operace";"Datum";"Objem";"Měna";"Protiúčet";"Název protiúčtu";"Kód banky";"Název banky";"KS";"VS";"SS";"Poznámka";"Zpráva pro příjemce";"Typ";"Provedl";"Upřesnění";"Poznámka";"BIC";"ID pokynu"
+"27053892416";"14.05.2025";"-150";"CZK";"2002246740";"Univerzitní 721/3";"2010";"Fio banka, a.s.";"";"";"";"";"";"Platba převodem uvnitř banky";"Kolčák, Miloš";"";"";"";"37826199964"
+"27078841522";"31.05.2025";"0,15";"CZK";"";"";"";"";"";"";"";"";"";"Připsaný úrok";"";"";"";"";"37924725177"
+"27078841523";"31.05.2025";"-0,02";"CZK";"";"";"";"";"";"";"";"";"";"Odvod daně z úroků";"";"";"";"";"37924725177"
